@@ -17,7 +17,8 @@ This application was developed as part of an academic activity in the "Database 
 
 ## Sumário / Summary
 
-1. [Socket]()
+1. [Home]()
+2. [DBeaver]()
 
 
 
