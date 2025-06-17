@@ -1,1 +1,1 @@
-<h1>MER</h1>
+<h1>Modelo Entidade Relacionamento / Entity Relationship Model </h1>
