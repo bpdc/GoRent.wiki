@@ -20,7 +20,7 @@ This application was developed as part of an academic activity in the "Database 
 <ol>
   <li><a href="https://github.com/bpdc/GoRent/wiki/1.-DBeaver">DBeaver</a></li>
   <li><a href="https://github.com/bpdc/GoRent/wiki/2.-MER">MER</a></li>
-  <li><a href="https://github.com/bpdc/GoRent/wiki/3.-ML/_edit">ML</a></li>
+  <li><a href="https://github.com/bpdc/GoRent/wiki/3.-ML">ML</a></li>
 </ol>
 
 
