@@ -8,14 +8,14 @@ This application was developed as part of an academic activity in the "Database 
 </strong>
 
 > <h3>Dúvidas sobre a aplicação / Questions about the application ❓</h3>
-> Sinta-se à vontade para nos contatar pelos seguinte e-mail: <strong> [pt_br] </strong>
+> Sinta-se à vontade para nos contatar pelos seguinte e-mail: <strong> [pt_br] </strong><br>
 > Feel free to contact us at the following email address: <strong> [en] </strong>
 > <br>
 > <br>
 > Beatriz Pimenta de Camargo - <a href="mailto:beatriz_de_camargo@hotmail.com.br">beatriz_de_camargo@hotmail.com.br</a><br>
 ![channels4_banner](https://github.com/user-attachments/assets/1021f93c-13a9-486a-8c5c-80624679bb57)
 
-## Sumário / Table of Contents
+## Sumário / Summary
 
 1. [Socket]()
 
