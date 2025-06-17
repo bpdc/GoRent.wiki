@@ -19,9 +19,8 @@ This application was developed as part of an academic activity in the "Database 
 
 <ol>
   <li><a href="https://github.com/bpdc/GoRent/wiki/1.-DBeaver">1. DBeaver</a></li>
-  <li><a href="https://github.com/bpdc/Socket/wiki/2.-Protocolo-TCP-e-UDP">Protocolos TCP e UDP</a></li>
-  <li><a href="https://github.com/bpdc/Socket/wiki/3.-Single-Thread">Single Thread</a></li>
-  <li><a href="https://github.com/bpdc/Socket/wiki/4.-Multi-Tread">Multi Thread</a></li>
+  <li><a href="https://github.com/bpdc/GoRent/wiki/2.-MER">2. MER</a></li>
+  <li><a href="https://github.com/bpdc/Socket/wiki/3.-Single-Thread">3. ML</a></li>
 </ol>
 
 
